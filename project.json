@@ -1,0 +1,17 @@
+{
+  "number": 313,
+  "name": "solar-maintenance-analyzer",
+  "title": "Solar Maintenance Analyzer",
+  "niche": "solar asset maintenance scheduling",
+  "target_user": "energy operators",
+  "primary_skill": "Python forecasting",
+  "secondary_skills": "Analyzer, validation, documentation, privacy-aware sample data",
+  "stack": "python",
+  "kind": "python",
+  "workflow": "compare records and explain the largest drivers for solar asset maintenance scheduling.",
+  "input_data": "tabular sample records",
+  "expected_output": "ranked analysis report",
+  "uniqueness": "Domain solar-maintenance addresses solar asset maintenance scheduling; workflow analyzer uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 32,
+  "workflow_index": 3
+}
